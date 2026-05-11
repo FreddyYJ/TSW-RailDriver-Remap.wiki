@@ -6,9 +6,9 @@ This page is the home of the TSW-RailDriver-Remap wiki.
 
 Copy the `.pak` files in `Build/` to TSW installation directory.
 
-For Steam version, copy them to:
+For Steam version, copy them into:
 ```
-<steam installation dir>\steamapps\common\Train Sim World 6\TS2Prototype\Content\DLC
+<steam installation dir>\steamapps\common\Train Sim World 6\WindowsNoEditor\TS2Prototype\Content\DLC
 ```
 
 ## Contribution
