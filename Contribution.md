@@ -8,7 +8,7 @@
 
 ### Setup environment
 
-#### Install TSW PC Editor
+#### 1. Install TSW PC Editor
 
 Run the Epic Games Launcher, login, and move to the store of latest Train Sim World Standard Edition by searching it.
 Scroll down to "Train Sim World 6 edition" and find "Train Sim World PC Editor".
@@ -24,7 +24,7 @@ This editor is based on Unreal Engine editor v4.26.1.
 
 Before moving to the next step, run TSW Editor once to initialize the files and directories.
 
-#### Install TSW-RailDriver-Remap
+#### 2. Install TSW-RailDriver-Remap
 
 Clone this repo in the directory you want.
 I highly recommend to clone outside from TSW Editor installation.
@@ -93,3 +93,12 @@ mklink /J "<path to repo>\TSW6-RailDriver-Remap\Saved" "<path to editor>\TrainSi
 ```
 
 This will create junctions in the repo.
+
+#### 3. Verify the installation
+
+Run the TSW Editor, and check the installation.
+
+1. Check "Mod Manager" and check there are a lot of mods.
+2. In "Content Browser", open the folder and click "DLG_DB_BR146-2". Move to Data > EHC and check there are two files: "EHC_DLG_DB_BR146-2" and "EHC_DLG_DB_BR146-2_BAK".
+
+Until now, you are all set to start your work!
