@@ -26,3 +26,70 @@ Before moving to the next step, run TSW Editor once to initialize the files and 
 
 #### Install TSW-RailDriver-Remap
 
+Clone this repo in the directory you want.
+I highly recommend to clone outside from TSW Editor installation.
+
+```
+git clone https://github.com/FreddyYJ/TSW-RailDriver-Remap.git
+```
+
+After cloning, you have to synchronize the assets and scripts to your TSW Editor installation.
+The main working directory is
+```
+<path-to-editor>\TrainSimWorldPCEditor\TS2Prototype
+```
+
+There are several options to do this.
+
+1. Manual Copy & Paste
+
+Just copy `Mods`, `Plugins` and `Saved` directories to main work directory.
+After you modify them, copy and paste them back to the repo.
+
+2. Synchronize the directories
+
+The scripts below automatically synchronize the files.
+This script is generate by AI and I didn't test it.
+You may modify some codes or paths.
+
+```batch
+@echo off
+set /p EDITOR_ROOT="Editor project root (e.g. <path to editor>\TrainSimWorldPCEditor\TS2Prototype): "
+
+if not exist "%EDITOR_ROOT%" (
+    echo Error: Path not found.
+    pause & exit /b 1
+)
+
+set REPO_BASE=%~dp0
+
+for %%D in (Mods Plugins Saved) do (
+    if exist "%EDITOR_ROOT%\%%D" (
+        echo Syncing %%D...
+        xcopy /e /y /i "%EDITOR_ROOT%\%%D\*" "%REPO_BASE%%%D\" > nul
+    ) else (
+        echo [SKIP] %%D
+    )
+)
+
+echo Done!
+pause
+```
+
+3. Copy the files and create junction
+
+Most comfortable way is copying every files into editor work directory and create junctions in the repo.
+
+First, copy every files in `Mods`, `Plugins` and `Saved` into the working directory.
+Be careful the path after paste in `TS2Prototype`.
+
+And then, remove `Mods`, `Plugins` and `Saved` directory in the repo.
+
+Lastly, open the Command Prompt and create junctions with:
+```
+mklink /J "<path to repo>\TSW6-RailDriver-Remap\Plugins" "<path to editor>\TrainSimWorldPCEditor\TS2Prototype\Plugins"
+mklink /J "<path to repo>\TSW6-RailDriver-Remap\Mods" "<path to editor>\TrainSimWorldPCEditor\TS2Prototype\Mods"
+mklink /J "<path to repo>\TSW6-RailDriver-Remap\Saved" "<path to editor>\TrainSimWorldPCEditor\TS2Prototype\Saved"
+```
+
+This will create junctions in the repo.
