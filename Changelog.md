@@ -1,4 +1,10 @@
 ## Changelog
+* v0.2.1: Fixed ETCS Acknowledge in RABe 523
+  * ETCS Acknowledge is now available in RABe 523
+
+* v0.2.0: Switzerland and Netherland
+  * Added 3 Swiss locomotives
+  * Added 2 Dutch locomotives
 
 * v0.1.0: Austria, Czech, France and bug fix
   * Added 3 Austrian locomotives
