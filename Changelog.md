@@ -1,4 +1,7 @@
 ## Changelog
+* v0.3.0: UK Diesel and Electric Locomotives
+  * Added Class 08 to 90
+
 * v0.2.1: Fixed ETCS Acknowledge in RABe 523
   * ETCS Acknowledge is now available in RABe 523
 
