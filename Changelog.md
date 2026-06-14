@@ -1,4 +1,7 @@
 ## Changelog
+* v0.4.1: German EMUs throttle fix
+  * Fixed throttle idle for BR 422, 423, 425, 430 and 442
+
 * v0.4.0: UK DMUs
   * Added Class 101 to 220
 
