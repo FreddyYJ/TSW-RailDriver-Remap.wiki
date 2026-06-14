@@ -1,4 +1,7 @@
 ## Changelog
+* v0.4.0: UK DMUs
+  * Added Class 101 to 220
+
 * v0.3.0: UK Diesel and Electric Locomotives
   * Added Class 08 to 90
 
