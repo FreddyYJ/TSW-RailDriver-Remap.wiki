@@ -1,4 +1,7 @@
 ## Changelog
+* v0.4.2: German DMUs throttle fix
+  * Fixed throttle idle for BR 612 and 642
+
 * v0.4.1: German EMUs throttle fix
   * Fixed throttle idle for BR 422, 423, 425, 430 and 442
 
