@@ -1,4 +1,8 @@
 ## Changelog
+* v0.5.0: UK Steam Locomotives
+  * Added UK Steam Locomotives (LMS Fowler, Stanier and Jubilee)
+  * Added Flying Scotsman
+
 * v0.4.2: German DMUs throttle fix
   * Fixed throttle idle for BR 612 and 642
 
