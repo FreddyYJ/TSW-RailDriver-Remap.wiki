@@ -1,4 +1,7 @@
 ## Changelog
+* v0.5.1: The other nations throttle fix
+  * Fixed throttle for Austria, France, Netherland and Switzerland EMUs
+
 * v0.5.0: UK Steam Locomotives
   * Added UK Steam Locomotives (LMS Fowler, Stanier and Jubilee)
   * Added Flying Scotsman
