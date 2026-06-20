@@ -1,4 +1,11 @@
 ## Changelog
+* v0.5.3: Class 08, 86 and 87 fix
+  * Fixed throttle issue in Class 86 and 87
+  * Fixed disappear WCML: Crewe-Preston from menu by Class 08
+
+* v0.5.2: WCML: Crewe-Preston
+  * Added new route WCML: Crewe-Preston
+
 * v0.5.1: The other nations throttle fix
   * Fixed throttle for Austria, France, Netherland and Switzerland EMUs
 
