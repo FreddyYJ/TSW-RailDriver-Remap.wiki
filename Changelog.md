@@ -1,4 +1,9 @@
 ## Changelog
+* v0.6.1: Class 101 and 170 fixed
+  * Added Gear lever to Independent Brake lever
+  * Fixed throttle idle for Class 170
+  * Fixed AWS Cut-Out and Vigilance Isolation for Class 170/171
+
 * v0.6.0: UK EMUs
   * Added UK EMUs (Class 313 to 807, 1938/1972 Tube Stock)
   * Fixed throttle for Class 08/09, 86 and 87
