@@ -1,4 +1,8 @@
 ## Changelog
+* v0.6.0: UK EMUs
+  * Added UK EMUs (Class 313 to 807, 1938/1972 Tube Stock)
+  * Fixed throttle for Class 08/09, 86 and 87
+
 * v0.5.3: Class 08, 86 and 87 fix
   * Fixed throttle issue in Class 86 and 87
   * Fixed disappear WCML: Crewe-Preston from menu by Class 08
