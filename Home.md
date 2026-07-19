@@ -13,7 +13,7 @@ For Steam version, copy them into:
 
 ## Changelog
 
-See Releases to find changelogs.
+See [Releases](https://github.com/FreddyYJ/TSW-RailDriver-Remap/releases) to find changelogs.
 
 ## Contribution
 
