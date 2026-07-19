@@ -11,6 +11,11 @@ For Steam version, copy them into:
 <steam installation dir>\steamapps\common\Train Sim World 6\WindowsNoEditor\TS2Prototype\Content\DLC
 ```
 
+## Changelog
+
+See Releases to find changelogs.
+
 ## Contribution
 
-To contribute our project, please follow the pages below:
+To contribute our project, please follow the pages in wiki:
+https://github.com/FreddyYJ/TSW-RailDriver-Remap/wiki/Contribution
